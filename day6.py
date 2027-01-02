@@ -52,8 +52,3 @@
 #         arr[a],arr[b]=arr[b],arr[a]
 #     return arr
 
-
-# 수열과 구간 쿼리 2
-def solution(arr, queries):
-    answer = []
-    return answer
